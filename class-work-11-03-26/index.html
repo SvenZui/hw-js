@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div id="container" class="container none">
+        <h2>Log in</h2>
+        <input type="text" placeholder="Enter name">
+        <input type="email" placeholder="Enter email">
+        <p id="extra-text" class="hidden">dfskfsjkhjdkhgdkjfgkj</p>
+        <button class="close-btn" onclick="remove()">×</button>
+    </div>
+
+    <div class="btn-group">
+        <button onclick="add()">add</button>
+        <button onclick="remove()">remove</button>
+        <button class="btn-style" onclick="change()">change</button>
+        <button class="btn-text" onclick="toggleText()">add/remove</button>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
