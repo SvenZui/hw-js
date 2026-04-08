@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style2.css" />
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="header-wrap flex">
+
+                <div class="header-logo">
+                    <img src="images/лого школи 1.png" alt="logo">
+                </div>
+
+                <nav>
+                    <ul class="header-menu flex">
+                        <li class="header-item">
+                            <a href="#" class="header-link">Головна</a>
+                        </li>
+                        <li class="header-item">
+                            <a href="#" class="header-link">Про нас</a>
+                        </li>
+                        <li class="header-item">
+                            <a href="#" class="header-link">Математика</a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <button class="header-button flex">Приєднатися</button>
+
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="hero-btn">
+                МАТЕМАТИКА&JAVASCRIPT
+            </div>
+        </section>
+
+        <section class="content container">
+
+            <div class="row">
+                <div class="box calculator-box">
+                    <h3>Математичний калькулятор</h3>
+                    <div class="calculator-form">
+                        <input type="number" id="num1" placeholder="Число 1">
+                        <select id="operator">
+                            <option value="+">+</option>
+                            <option value="-">-</option>
+                            <option value="*">*</option>
+                            <option value="/">/</option>
+                        </select>
+                        <input type="number" id="num2" placeholder="Число 2">
+                        <button id="calcBtn">Обчислити</button>
+                    </div>
+                    <p id="result">Результат: </p>
+                </div>
+
+                <div class="box compare-box">
+                    <h3>Порівняння чисел</h3>
+                    <div class="compare-form">
+                        <input type="number" id="compNum1" placeholder="Число 1">
+                        <input type="number" id="compNum2" placeholder="Число 2">
+                        <button id="compareBtn">Порівняти</button>
+                    </div>
+                    <p id="compareResult">Результат: </p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="box discriminant-box">
+                    <h3>Обчислення дискримінанту</h3>
+                    <div class="discriminant-form">
+                        <input type="number" id="a" placeholder="a">
+                        <input type="number" id="b" placeholder="b">
+                        <input type="number" id="c" placeholder="c">
+                        <button id="discrBtn">Обчислити D</button>
+                    </div>
+                    <p id="discrResult">Дискримінант: </p>
+                </div>
+
+                <div class="box guess-box">
+                    <h3>Гра "Вгадай число"</h3>
+                    <div class="guess-form">
+                        <input type="number" id="guessInput" placeholder="Введіть число">
+                        <button id="guessBtn">Вгадати</button>
+                    </div>
+                    <p id="guessResult"></p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="box range-box">
+                    <h3>Від 1 до 100</h3>
+                    <div class="one-hundred">
+                        <button id="addNumber">Додати</button>
+                    </div>
+                    <p id="numberResult">0</p>
+                </div>
+
+                <div class="box reaction-box">
+                    <h3>Дізнатися швидкість реакції</h3>
+                    <p>Натистіть кнопку 'start', коли будете готові почати гру, екран стане червоним, і вам треба буде
+                        натистути на нього коли він стане зеленим</p>
+                    <button id="Start_buttoon">Start</button>
+                    <p id="reaction_result">Резутьтат:</p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="images/лого школи 1.png" alt="Logo" />
+            </div>
+
+            <div class="footer-column">
+                <h3>Навчання</h3>
+                <ul>
+                    <li>Загальноосвітня школа</li>
+                    <li>Початкова школа</li>
+                </ul>
+                <div class="socials">
+                    <img src="images/Group 46.png" alt="Соцмережі" />
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3>Контакти</h3>
+                <p>Вул. Ленкавського, 17б</p>
+                <p>(067) 699-57-76</p>
+                <p>lf@itstep.org</p>
+                <p>Пн–Пт 09:00–19:00</p>
+                <p>Сб 09:00–16:00</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="index.js"></script>
+</body>
+
+</html>
