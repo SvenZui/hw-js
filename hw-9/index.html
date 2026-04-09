@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <section id="darkThemeSection">
+        <h2>Темна тема</h2>
+        <button id="darkBtn">Перемкнути тему</button>
+        <div id="darkContent" style="padding: 10px; margin-top: 10px;">
+            Тут текст і фон змінюються
+        </div>
+    </section>
+
+    <section id="calculator">
+        <h2>Калькулятор</h2>
+        <input type="text" id="screen" readonly>
+        <div id="buttons">
+            <button class="numBtn">7</button>
+            <button class="numBtn">8</button>
+            <button class="numBtn">9</button>
+            <button class="opBtn">+</button>
+            <br>
+            <button class="numBtn">4</button>
+            <button class="numBtn">5</button>
+            <button class="numBtn">6</button>
+            <button class="opBtn">-</button>
+            <br>
+            <button class="numBtn">1</button>
+            <button class="numBtn">2</button>
+            <button class="numBtn">3</button>
+            <button class="opBtn">*</button>
+            <br>
+            <button class="numBtn">0</button>
+            <button id="clear">C</button>
+            <button id="equals">=</button>
+            <button class="opBtn">/</button>
+        </div>
+    </section>
+
+    <section id="formSection">
+        <h2>Форма</h2>
+        <form id="myForm">
+            <input type="text" id="name" placeholder="Введіть ім'я">
+            <button type="submit">Відправити</button>
+        </form>
+        <div id="msg"></div>
+    </section>
+
+    <section id="clickGame">
+        <h2>Гра "Клікни швидше"</h2>
+        <button id="start">Старт</button>
+        <div>Час: <span id="time">5</span> сек</div>
+        <button id="clickBtn" disabled>Клікни мене!</button>
+        <div>Кліки: <span id="count">0</span></div>
+    </section>
+
+
+
+
+
+
+    <script src="js/index.js"></script>
+</body>
+
+</html>
